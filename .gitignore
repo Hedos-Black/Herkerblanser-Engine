@@ -1,0 +1,33 @@
+# Build outputs
+/build/
+/out/
+/bin/
+/lib/
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake-build-*/
+
+# Compiled objects and libraries
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.dylib
+*.exe
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sln.iml
+*.code-workspace
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# Archives
+# Keep source releases explicit; remove this rule if archives must be ignored.
