@@ -1,0 +1,25 @@
+# build outputs
+build/
+dist/
+out/
+
+# scratch and diagnostics
+_probe/
+*.log
+
+# mesh assets (generated OBJ files stay out; keep hand-authored assets if added)
+*.obj
+!assets/**/*.obj
+
+# MSVC / editor artefacts
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.exe
+.vs/
+CMakeUserPresets.json
+
+# OS noise
+Thumbs.db
+desktop.ini
